@@ -4,7 +4,7 @@ So you have:
 
 Now let's list our brands!
 
-Setup our variables
+Setup our variables.
 ```python
 API_KEY = '<enter_key>'
 ACCESS_TOKEN = '<enter_token>'
