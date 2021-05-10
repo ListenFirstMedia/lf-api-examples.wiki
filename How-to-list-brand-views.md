@@ -4,6 +4,7 @@ So you have:
 
 Now let's list our brands!
 
+Setup our variables
 ```python
 API_KEY = '<enter_key>'
 ACCESS_TOKEN = '<enter_token>'
@@ -15,6 +16,7 @@ headers = {
   "Authorization": "Bearer " + ACCESS_TOKEN}
 
 ```
+Make the request.
 ```python
 res = requests.get(URL, headers=headers)
 if res.status_code == 200:
