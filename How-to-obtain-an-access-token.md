@@ -25,4 +25,6 @@ access_token = None
 if res.status_code == 200:
     auth_obj = json.loads(res.text)
     access_token = auth_obj['access_token']
+else:
+    raise RuntimeError(res.text)
 ```
