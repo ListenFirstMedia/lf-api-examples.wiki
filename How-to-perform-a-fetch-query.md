@@ -1,0 +1,43 @@
+So you have: 
+- api_key
+- were able to obtain an access token
+
+Now you want to fetch some data. Here's how to do that in Python. 
+
+```python
+API_KEY = <enter_key>
+ACCESS_TOKEN = <enter_token>
+URL = 'https://api.lfmdev.in/v20200626/analytics/fetch'
+
+headers = {
+  "Content-Type": "application/json",
+  "X-API-KEY": API_KEY,
+  "Authorization": "Bearer " + ACCESS_TOKEN}
+
+request = {
+    "dataset_id": "dataset_brand_listenfirst",
+    "metrics": [
+	"lfm.engagement_score.overall_v2",
+    ],
+    "start_date": "2020-10-11",
+    "end_date": "2020-10-13",
+    "filters": [
+	{  "field": "lfm.brand_view.id",
+	   "operator": "IN",
+	   "values": [9321]
+	}
+    ],
+    "group_by": [
+	"lfm.fact.date_str",
+        "lfm.brand_view.id"
+    ]
+}
+
+res = requests.post(URL, json=request, headers=headers)
+if res.status_code == 200:
+  response_body = json.loads(res.text)
+  return response_body
+else:
+  raise RuntimeError(res.text)
+
+```
