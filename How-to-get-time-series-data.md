@@ -4,6 +4,7 @@ So you have:
 
 Now you want to fetch some data. Here's how to do that in Python. 
 
+Setup our variables
 ```python
 API_KEY = '<enter_key>'
 ACCESS_TOKEN = '<enter_token>'
@@ -13,7 +14,9 @@ headers = {
   "Content-Type": "application/json",
   "X-API-KEY": API_KEY,
   "Authorization": "Bearer " + ACCESS_TOKEN}
-
+```
+Configure the request.
+```python
 request = {
     "dataset_id": "dataset_brand_listenfirst",
     "metrics": [
@@ -32,7 +35,9 @@ request = {
         "lfm.brand_view.id"
     ]
 }
-
+```
+Make the request
+```python
 res = requests.post(URL, json=request, headers=headers)
 if res.status_code == 200:
   response_body = json.loads(res.text)
