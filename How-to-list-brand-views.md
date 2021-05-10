@@ -59,3 +59,34 @@ A successful response!
 }
 ```
 
+Let's say we want to select additional fields. 
+```python
+params = {
+  "fields": "lfm.brand.genre,lfm.brand.programmers"
+}
+res = requests.get(URL, headers=headers, params=params)
+if res.status_code == 200:
+  response_body = json.loads(res.text)
+  print(response_body)
+else:
+  raise RuntimeError(res.text)
+```
+
+Or we want to filter our results.
+```python
+filters = [
+  "field": "lfm.brand_view.id",
+  "operator": "IN",
+  "values": [97455, 60919]
+]
+
+params = {
+  "filters": json.dumps(filters)
+}
+res = requests.get(URL, headers=headers, params=params)
+if res.status_code == 200:
+  response_body = json.loads(res.text)
+  print(response_body)
+else:
+  raise RuntimeError(res.text)
+```
