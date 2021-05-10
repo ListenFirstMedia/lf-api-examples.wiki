@@ -36,6 +36,10 @@ request = {
     ]
 }
 ```
+Note the filters parameter. We filter for a single brand view by id. 
+You can use [brand views tutorial](https://github.com/ListenFirstMedia/lf-api-examples/wiki/wiki/How-to-list-brand-views) to learn
+how to retrieve brand views.
+
 Make the request
 ```python
 res = requests.post(URL, json=request, headers=headers)
