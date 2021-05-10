@@ -11,15 +11,15 @@ Now you are ready to authenticate!
 import requests
 import json
 
-client_secret = '<client_secret>'
-client_id = '<client_id>'
-url = 'https://auth.listenfirstmedia.com/oauth2/token'
+CLIENT_SECRET = '<client_secret>'
+CLIENT_ID = '<client_id>'
+URL = 'https://auth.listenfirstmedia.com/oauth2/token'
 
 headers = {'content-type': 'application/x-www-form-urlencoded'}
-request = {'client_id': client_id, 
-           'client_secret': client_secret,
+request = {'client_id': CLIENT_ID, 
+           'client_secret': CLIENT_ID,
            'grant_type': 'client_credentials'}
-res = requests.post(url, data=request, headers=headers)
+res = requests.post(URL, data=request, headers=headers)
 
 access_token = None
 if res.status_code == 200:
