@@ -24,7 +24,7 @@ else:
 ```
 
 A successful response
-```
+```json
 {
   "records": [
     {
