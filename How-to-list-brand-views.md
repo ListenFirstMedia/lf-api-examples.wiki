@@ -14,6 +14,8 @@ headers = {
   "X-API-KEY": API_KEY,
   "Authorization": "Bearer " + ACCESS_TOKEN}
 
+```
+```python
 res = requests.get(URL, headers=headers)
 if res.status_code == 200:
   response_body = json.loads(res.text)
