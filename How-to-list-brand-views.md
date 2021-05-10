@@ -17,13 +17,13 @@ headers = {
 res = requests.get(URL, headers=headers)
 if res.status_code == 200:
   response_body = json.loads(res.text)
-  return response_body
+  print(response_body)
 else:
   raise RuntimeError(res.text)
 
 ```
 
-A successful response:
+A successful response!
 ```json
 {
   "records": [
