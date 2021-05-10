@@ -1,6 +1,6 @@
 So you have: 
 - api_key
-- were able to obtain an access token
+- were able to obtain an [access token](https://github.com/ListenFirstMedia/lf-api-examples/wiki/How-to-obtain-an-access-token)
 
 Now you want to fetch some data. Here's how to do that in Python. 
 
