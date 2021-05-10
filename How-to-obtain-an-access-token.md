@@ -17,7 +17,7 @@ URL = 'https://auth.listenfirstmedia.com/oauth2/token'
 
 headers = {'content-type': 'application/x-www-form-urlencoded'}
 request = {'client_id': CLIENT_ID, 
-           'client_secret': CLIENT_ID,
+           'client_secret': CLIENT_SECRET,
            'grant_type': 'client_credentials'}
 res = requests.post(URL, data=request, headers=headers)
 
