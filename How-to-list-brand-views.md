@@ -23,3 +23,59 @@ else:
 
 ```
 
+A successful response
+```
+{
+  "records": [
+    {
+      "id": 61208,
+      "name": "1001 Grams (Standard View)",
+      "type": "STANDARD",
+      "dimensions": {
+        "lfm.brand.name": "1001 Grams"
+      }
+    },
+    {
+      "id": 7677,
+      "name": "1001 Inventions (Custom View)",
+      "type": "CUSTOM",
+      "dimensions": {
+        "lfm.brand.name": "1001 Inventions"
+      }
+    },
+    {
+      "id": 97454,
+      "name": "100 Anos Tequila (Custom View)",
+      "type": "CUSTOM",
+      "dimensions": {
+        "lfm.brand.name": "100 Anos Tequila"
+      }
+    },
+    {
+      "id": 97455,
+      "name": "100 Anos Tequila (Standard View)",
+      "type": "STANDARD",
+      "dimensions": {
+        "lfm.brand.name": "100 Anos Tequila"
+      }
+    },
+    {
+      "id": 5252,
+      "name": "100 Bloody Acres (Custom View)",
+      "type": "CUSTOM",
+      "dimensions": {
+        "lfm.brand.name": "100 Bloody Acres"
+      }
+    },
+    {
+      "id": 60919,
+      "name": "100 Bloody Acres (Standard View)",
+      "type": "STANDARD",
+      "dimensions": {
+        "lfm.brand.name": "100 Bloody Acres"
+      }
+    }
+  ]
+}
+```
+
