@@ -16,10 +16,10 @@ client_id = '<client_id>'
 url = 'https://auth.listenfirstmedia.com/oauth2/token'
 
 headers = {'content-type': 'application/x-www-form-urlencoded'}
-auth = {'client_id': client_id, 
+request = {'client_id': client_id, 
         'client_secret': client_secret,
         'grant_type': 'client_credentials'}
-res = requests.post(url, data=auth, headers=headers)
+res = requests.post(url, data=request, headers=headers)
 
 access_token = None
 if res.status_code == 200:
