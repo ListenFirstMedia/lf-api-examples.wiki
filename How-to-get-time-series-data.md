@@ -5,8 +5,8 @@ So you have:
 Now you want to fetch some data. Here's how to do that in Python. 
 
 ```python
-API_KEY = <enter_key>
-ACCESS_TOKEN = <enter_token>
+API_KEY = '<enter_key>'
+ACCESS_TOKEN = '<enter_token>'
 URL = 'https://api.lfmdev.in/v20200626/analytics/fetch'
 
 headers = {
