@@ -1,6 +1,6 @@
 The purpose of this tutorial is to show how to obtain and access_token. This token is required to make requests. 
 
-So you have your api credentials:
+So you have:
 - client_secret
 - client_id
 
