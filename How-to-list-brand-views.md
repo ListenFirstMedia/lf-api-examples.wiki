@@ -23,7 +23,7 @@ else:
 
 ```
 
-A successful response
+A successful response:
 ```json
 {
   "records": [
