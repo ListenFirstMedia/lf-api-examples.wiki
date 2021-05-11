@@ -32,8 +32,8 @@ else:
 Successful Response
 ```json
 {
-  access_token: '<redacted token>',
-  expires_in: 3600,
-  token_type: 'Bearer'
+  "access_token": "<redacted token>",
+  "expires_in": 3600,
+  "token_type": "Bearer"
 }
 ```
