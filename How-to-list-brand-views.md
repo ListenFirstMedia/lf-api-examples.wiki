@@ -8,7 +8,7 @@ Setup our variables.
 ```python
 API_KEY = '<enter_key>'
 ACCESS_TOKEN = '<enter_token>'
-URL = 'https://api.lfmdev.in/v20200626/brand_views'
+URL = 'https://listenfirst.io/v20200626/brand_views'
 
 headers = {
   "Content-Type": "application/json",
