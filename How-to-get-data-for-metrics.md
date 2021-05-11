@@ -20,7 +20,7 @@ Configure the request.
 request = {
     "dataset_id": "dataset_brand_listenfirst",
     "metrics": [
-	"lfm.engagement_score.overall_v2",
+	"lfm.engagement_score.overall",
     ],
     "start_date": "2020-10-11",
     "end_date": "2020-10-13",
@@ -48,5 +48,50 @@ if res.status_code == 200:
   return response_body
 else:
   raise RuntimeError(res.text)
+
+```
+Sample Response
+```json
+{
+  "columns": [
+    {
+      "id": "lfm.fact.date_str",
+      "name": "Fact Date",
+      "class": "DIMENSION",
+      "data_type": "DATETIME"
+    },
+    {
+      "id": "lfm.brand_view.id",
+      "name": "Brand View ID",
+      "class": "DIMENSION",
+      "data_type": "INTEGER"
+    },
+    {
+      "id": "lfm.engagement_score.overall",
+      "name": "ListenFirst Digital Audience Rating",
+      "class": "METRIC",
+      "data_type": "INTEGER"
+    }
+  ]
+  "records": [
+    [
+      "2020-10-11",
+      9321,
+      1000
+    ],
+    [
+      "2020-10-12",
+      9321,
+      2000
+    ],
+    [
+      "2020-10-13",
+      9321,
+      1500
+    ]
+  ],  
+  "page": 1,
+  "has_more_pages": false
+}
 
 ```
