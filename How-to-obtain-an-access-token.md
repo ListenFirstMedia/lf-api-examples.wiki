@@ -28,3 +28,12 @@ if res.status_code == 200:
 else:
     raise RuntimeError(res.text)
 ```
+
+Successful Response
+```json
+{
+  access_token: '<redacted token>',
+  expires_in: 3600,
+  token_type: 'Bearer'
+}
+```
