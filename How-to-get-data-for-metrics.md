@@ -72,7 +72,7 @@ Sample Response
       "class": "METRIC",
       "data_type": "INTEGER"
     }
-  ]
+  ],
   "records": [
     [
       "2020-10-11",
