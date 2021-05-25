@@ -74,11 +74,11 @@ else:
 
 Or we want to filter our results.
 ```python
-filters = [
+filters = [{
   "field": "lfm.brand_view.id",
   "operator": "IN",
   "values": [97455, 60919]
-]
+}]
 
 params = {
   "filters": json.dumps(filters)
