@@ -77,7 +77,7 @@ If the job is completed and ready to download it can be done as follows
 ```python
 response_body = json.loads(res.text)                                                 
 if response_body['record']['state'] == 'completed':                                                                                                    
-   for url in response_body['record']['page_urls']:                                 
-       res = requests.get(url)                                                      
-       print(res.text)                                                              
+  for url in response_body['record']['page_urls']:                                 
+    res = requests.get(url)                                                      
+    print(res.text)                                                              
 ```
