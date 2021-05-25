@@ -81,3 +81,4 @@ if response_body['record']['state'] == 'completed':
     res = requests.get(url)                                                      
     print(res.text)                                                              
 ```
+Each file will return a response like that of [fetch endpoint](https://github.com/ListenFirstMedia/lf-api-examples/wiki/How-to-get-data-for-metrics)
