@@ -45,7 +45,7 @@ Make the request
 res = requests.post(URL, json=request, headers=headers)
 if res.status_code == 200:
   response_body = json.loads(res.text)
-  return response_body
+  return print(response_body)
 else:
   raise RuntimeError(res.text)
 
