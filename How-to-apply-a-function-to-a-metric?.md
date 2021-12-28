@@ -15,6 +15,7 @@ Note the two different ways to specify a metric. The pure `field.id` and a JSON 
 ## Share
 
 Share is used to specify the metric contribution a particular row has to the overall result set.
+See above for an example.
 
 ## Rank
 
