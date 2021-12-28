@@ -23,9 +23,9 @@ We can add this to and existing request like:
         "end_date": "{{nDaysSinceKeyDate 5}}",                                                                                                                                                              
         "group_by": ["lfm.brand_view.id", "lfm.brand.key_date_days_since"],                                                                                                                                 
         "metrics": ["youtube.channel_video.views_c"],                                                                                                                                                                 
-        "filters": [{'field': 'lfm.brand_view.id',                                                                                                                                                          
-                      'operator': 'IN',                                                                                                                                                                     
-                      'values': [2842] }],
+        "filters": [{"field": "lfm.brand_view.id",                                                                                                                                                          
+                      "operator": "IN",                                                                                                                                                                     
+                      "values": [2842] }],
        "user_data": {                                                                                                                                                                                      
                        "brand_key_dates":                                                                                                                                                                   
                         { "columns": ["lfm.brand_view.id", "lfm.brand.key_date"],                                                                                                                           
