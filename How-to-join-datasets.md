@@ -72,7 +72,7 @@ The below is an example of a request which utilizes joins:
 }
 ```
 
-Key notes:
+## Key notes:
 - Subrequest is a subset of a fetch request.
 - The filters are implicitly pushed down from the base request into the subrequests. At the time of this message, subrequest filters are not supported.
 - Any field that is selected in the base request must be either a part of the base data_set or explicitly selected in a subrequest.
@@ -80,3 +80,4 @@ Key notes:
   - Explicit selection is required to minimize ambiguity in the event there are datapoints accessible through multiple datasets.
 - The default join type is a left join.
 - Typically the join_keys are whatever the group_by is.
+- At the time of this message, cross-dataset joins with different dataset analysis types are not supported. Meaning Content datasets cannot be joined with Brand datasets.
