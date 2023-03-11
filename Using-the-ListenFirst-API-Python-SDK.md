@@ -53,7 +53,7 @@ request = {
         {
             "field": "lfm.brand_view.id",
 	    "operator": "IN",
-	    "values": [9321]
+	    "values": [1234]
         }
     ],
     "group_by": [
