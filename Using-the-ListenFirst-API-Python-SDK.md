@@ -11,7 +11,7 @@ Whereas previously access token generation was the user's responsibility, token 
 import lfapi
 
 auth = lfapi.Auth(<client_id>, <client_secret>)
-access_token = auth.token
+access_token = auth.access_token
 ```
 
 Similarly, all HTTP requests to the ListenFirst API are handled by the `lfapi.Client` class, which takes an API key and `lfapi.Auth` object as arguments:
