@@ -98,7 +98,7 @@ Note: `pandas` is an optional dependency. This method is available if the librar
 Asynchronous fetch jobs have additionally been encapsulated in a specialized method:
 ```python
 fetch_job = client.create_fetch_job({"fetch_params": request})  # lfapi.FetchJob model
-print(client.show_fetch_job(fetch_job.id).status)
+print(client.show_fetch_job(fetch_job.id).state)
 ```
 Job polling has been implemented as its own convenience method, as has async page download:
 ```python
