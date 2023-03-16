@@ -114,6 +114,6 @@ Finally, scheduled configuration has also been given its own set of methods:
 ```python
 schedule_configs = client.list_schedule_configs()  # lfapi.ScheduleConfig model
 new_config = client.create_schedule_config(
-    {**request, "cron_expression": '0 9 * * *'}
+    {"fetch_params": request, "cron_expression": '0 9 * * *'}
 )
 ```
