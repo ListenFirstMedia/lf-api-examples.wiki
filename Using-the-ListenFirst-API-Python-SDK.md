@@ -110,10 +110,23 @@ fetch_job = client.poll_fetch_job(fetch_job.id)
 for i, page in enumerate(fetch_job.download_pages()):  # lfapi.AnalyticResponse model
     page.to_csv(f'example_{i}.csv')
 ```
-Finally, scheduled configuration has also been given its own set of methods:
+Scheduled configuration has also been given its own set of methods:
 ```python
 schedule_configs = client.list_schedule_configs()  # lfapi.ScheduleConfig model
-new_config = client.create_schedule_config(
-    {"fetch_params": request, "cron_expression": '0 9 * * *'}
-)
+new_config = client.create_schedule_config({
+    "fetch_params": request,
+    "cron_expression": '0 9 * * *'
+})
+```
+Finally, both synchronous and asynchronous querying have been given their own convenience methods which take as input a query parameters object (along with some additional endpoint-specific arguments), and return a generator containing response pages:
+```python
+sync_page_gen = client.sync_analytic_query(request, per_page=100, max_pages=5)
+for i, page in enumerate(sync_page_gen):
+    page.to_csv(f'sync_example_{i}.csv')
+
+async_page_gen = client.async_analytic_query(request,
+                                             client_context='test query',
+                                             max_rows=1000)
+for i, page in enumerate(async_page_gen):
+    page.to_csv(f'async_example_{i}.csv')
 ```
