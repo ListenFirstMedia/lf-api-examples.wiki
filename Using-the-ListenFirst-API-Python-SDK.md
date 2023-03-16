@@ -89,6 +89,10 @@ With the response wrapped in a model, we can export it to CSV like we did above 
 ```python
 query_data.to_csv('example.csv')
 ```
+or JSON:
+```python
+query_data.to_json('example.json')
+```
 or even a Pandas DataFrame:
 ```python
 df = query_data.to_pandas()  # raises NotImplementedError unless user has installed pandas
