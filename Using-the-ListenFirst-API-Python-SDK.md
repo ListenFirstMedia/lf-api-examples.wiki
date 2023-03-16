@@ -71,7 +71,7 @@ In addition to token handling and request building, `lfapi` also handles respons
 ```python
 datasets = client.list_datasets()
 ```
-These specialized methods wrap the API response with an appropriate subclass of `lfapi.Model`, for easier handling and manipulation:
+With the exception of `get_field_values()`, these specialized methods wrap the API response with an appropriate subclass of `lfapi.Model`, for easier handling and manipulation:
 ```python
 for dataset in datasets:  # lfapi.ListModel containing lfapi.Dataset items
     print(dataset.id)
