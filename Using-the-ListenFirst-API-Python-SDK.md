@@ -47,8 +47,8 @@ request = {
     "metrics": [
         "lfm.engagement_score.overall",
     ],
-    "start_date": "2020-10-11",
-    "end_date": "2020-10-13",
+    "start_date": "{{nDaysAgo 7}}",
+    "end_date": "{{maxDateAvailable}}",
     "filters": [
         {
             "field": "lfm.brand_view.id",
