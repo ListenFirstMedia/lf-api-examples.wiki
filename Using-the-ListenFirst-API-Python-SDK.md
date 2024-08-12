@@ -87,11 +87,11 @@ query_data = client.fetch(request)  # lfapi.AnalyticResponse model
 ```
 With the response wrapped in a model, we can export it to a number of data storage formats, similar to the `to_csv()` utility we used above with the `/dictionary/datasets` response:
 ```python
-query_data.to_csv('example.csv')    # CSV file
-query_data.to_json('example.json')  # JSON file
-df = query_data.to_pandas()         # Pandas DataFrame; raises NotImplementedError unless user has installed pandas
-tbl = query_data.to_pyarrow()       # PyArrow Table; raises NotImplementedError unless user has installed pyarrow
-query_data.write_parquet()          # Parquet file; raises NotImplementedError unless user has installed pyarrow.parquet
+query_data.to_csv('example.csv')             # CSV file
+query_data.to_json('example.json')           # JSON file
+df = query_data.to_pandas()                  # Pandas DataFrame; raises NotImplementedError unless user has installed pandas
+tbl = query_data.to_pyarrow()                # PyArrow Table; raises NotImplementedError unless user has installed pyarrow
+query_data.write_parquet('example.parquet')  # Parquet file; raises NotImplementedError unless user has installed pyarrow.parquet
 ```
 Note: `pandas`, `pyarrow`, and `pyarrow.parquet` are optional dependencies. The associated methods are available if their respective libraries are installed, but `lfapi` does not require them to perform properly.
 
