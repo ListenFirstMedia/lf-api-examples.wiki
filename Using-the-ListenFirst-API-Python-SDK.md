@@ -85,19 +85,15 @@ Using the specialized `fetch()` method, we can perform the analytic query we wro
 ```python
 query_data = client.fetch(request)  # lfapi.AnalyticResponse model
 ```
-With the response wrapped in a model, we can export it to CSV like we did above for the `/dictionary/datasets` response:
+With the response wrapped in a model, we can export it to a number of data storage formats, similar to the `to_csv()` utility we used above with the `/dictionary/datasets` response:
 ```python
-query_data.to_csv('example.csv')
+query_data.to_csv('example.csv')    # CSV file
+query_data.to_json('example.json')  # JSON file
+df = query_data.to_pandas()         # Pandas DataFrame; raises NotImplementedError unless user has installed pandas
+tbl = query_data.to_pyarrow()       # PyArrow Table; raises NotImplementedError unless user has installed pyarrow
+tbl = query_data.write_parquet()    # Parquet file; raises NotImplementedError unless user has installed pyarrow.parquet
 ```
-or JSON:
-```python
-query_data.to_json('example.json')
-```
-or even a Pandas DataFrame:
-```python
-df = query_data.to_pandas()  # raises NotImplementedError unless user has installed pandas
-```
-Note: `pandas` is an optional dependency. This method is available if the library is installed, but `lfapi` does not require it to perform properly.
+Note: `pandas`, `pyarrow`, and `pyarrow.parquet` are optional dependencies. The associated methods are available if their respective libraries are installed, but `lfapi` does not require them to perform properly.
 
 Asynchronous fetch jobs have additionally been encapsulated in a specialized method:
 ```python
