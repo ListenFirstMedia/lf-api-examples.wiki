@@ -8,7 +8,9 @@ The API supports the application of functions to metrics. Functions can be enter
        "fn": {                                                                                                                                                                                         
               "name": "share"                                                                                                                                                                             
         }                                                                                                                                                                                               
-    },                                                                                                                                                                                                 ]}
+    },
+    ...
+]}
 ```
 Note the two different ways to specify a metric. The pure `field.id` and a JSON object. The JSON object can take a `fn` attribute to apply a function to the field specified. In the above example the `share` function is applied.
 
